@@ -1,0 +1,26 @@
+{
+  "name": "the-last-train",
+  "version": "1.0.0",
+  "description": "A 51-second first-person short film made in code: a flooded subway station, a simulated fire and a man with a camcorder for a head.",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "aether": "12.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "film": "node tools/film.mjs",
+    "still": "node tools/still.mjs",
+    "test": "node tools/test.mjs",
+    "light": "node tools/trace.mjs",
+    "pace": "node tools/pace.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

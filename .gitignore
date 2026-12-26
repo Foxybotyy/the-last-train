@@ -1,0 +1,8 @@
+node_modules/
+dist/
+sound/takes/
+__pycache__/
+*.log
+.env*
+.DS_Store
+Thumbs.db
