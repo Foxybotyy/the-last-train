@@ -1,6 +1,6 @@
 # Prompts and reference images
 
-Everything that was typed into a model to get to the finished film, plus one prompt you can start your own from.
+The image and sound prompts behind the finished film, plus one prompt you can start your own from. Ideas and takes that were dropped are left out.
 
 - [Start your own](#start-your-own)
 - [Reference images](#reference-images)

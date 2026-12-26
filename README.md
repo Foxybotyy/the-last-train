@@ -17,7 +17,7 @@ A man with a camcorder for a head walks into a dead subway station. The train wa
 | | |
 | --- | --- |
 | **[How it was made](docs/HOW-IT-WAS-MADE.md)** | The whole process, step by step, and what went wrong |
-| **[Prompts and reference images](docs/PROMPTS.md)** | Every image and sound prompt, the pictures, and a prompt to start your own |
+| **[Prompts and reference images](docs/PROMPTS.md)** | The image and sound prompts behind the film, the pictures, and a prompt to start your own |
 | **[Sound](sound/README.md)** | How the soundtrack is put together |
 
 ## What is in here
